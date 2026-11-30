@@ -1,0 +1,425 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto';
+  font-weight: 300;
+  padding-bottom: 64px;          /* место под нижнее меню */
+}
+img
+{
+  display: block;
+  object-fit: contain;
+}
+
+
+h2 {
+  margin: 28px 16px 16px;
+  font-size: 17px;
+  font-weight: 400;
+}
+
+
+/* Телефон мобайл ферст*/
+
+
+.header {
+  display: flex;
+  flex-direction: column;        
+  align-items: center;
+  gap: 24px;
+  padding: 38px 16px 14px;
+  border-bottom: 1px solid #DCDCEC;
+}
+
+.logo {
+  font-family: 'Orbitron', sans-serif;
+  font-weight: 500;
+  font-size: 28px;
+  color: #4B1CC5;
+}
+
+.search {
+  width: 100%;
+  height: 42px;
+  padding: 0 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #DCDCDC;
+  border-radius: 6px;
+}
+
+
+
+.search input {
+  flex: 1;
+  border: none;
+  background: none;
+  outline: none;
+  font-size: 14px;
+}
+
+.menu-top {
+  display: none;                 
+}
+
+/* --- Баннер --- */
+.banners-mobile {
+  display: flex;
+  justify-content: center;  
+  gap: 12px;
+  margin-top: 20px;
+  overflow: hidden;          
+} 
+
+.banner-mobile {
+  position: relative;
+  width: 265px;
+  height: 145px;
+  flex: none;                
+  overflow: hidden;          
+  background: #0A0A0A;
+  border-radius: 4px;
+}
+
+.banner-mobile-text {
+  position: absolute;
+  left: 16px;
+  top: 16px;
+  font-size: 14px;
+  font-weight: 400;
+  color: #FFFFFF;
+}
+
+.banner-mobile-image {
+  width: 220px; 
+  height: 161px; 
+  transform: scaleX(-1); 
+  position: absolute; 
+  right: 10px;  
+  bottom: -10px; 
+}
+
+.banner-desktop {
+  display: none;                
+}
+
+/* Каталог */
+.catalog {
+  display: flex;
+  gap: 14px;
+  padding: 0 16px;
+  overflow-x: auto;              
+}
+
+.catalog-item {
+  width: 96px;
+  flex: none;                   
+  text-align: center;
+  font-size: 12px;
+}
+
+.catalog-item img {
+  width: 96px;
+  height: 96px;
+  margin-bottom: 8px;
+  background: #BCBCFF;
+  border-radius: 6px;
+}
+
+/*  Акции */
+.promo-title {
+  padding-bottom: 14px;
+  margin-bottom: 0;
+  border-bottom: 1px solid #DCDCEC;
+}
+
+.promo {
+  display: flex;
+  gap: 37px;
+  padding: 24px 16px;
+  overflow-x: auto;
+}
+
+.card {
+  width: 131px;
+  flex: none;
+  font-size: 13px;
+}
+
+.card-image {
+  position: relative;           
+  width: 106px;
+  height: 106px;
+}
+
+.card-image img {
+  width: 100%;
+  height: 100%;
+  border: 1px solid #EEEEEE;
+  border-radius: 6px;
+}
+
+.card-discount {
+  position: absolute;
+  top: 0;
+  right: -4px;
+  padding: 9px 8px;
+  background: #F0B90B;
+  border-radius: 3px;
+  font-size: 13px;
+  font-weight: 400;
+}
+
+.card-dots {
+  width: 106px;
+  margin: 8px 0 12px;
+  text-align: center;
+  font-size: 12px;
+  color: #0F1FA3;
+}
+
+.card-name {
+  height: 40px;
+  font-weight: 400;
+  line-height: 20px;
+}
+
+.card-price {
+  margin: 10px 0;
+}
+
+.card-price b {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.card-price s {
+  font-size: 11px;
+  color: #8D8D8D;
+}
+
+.card-stock {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.card-stock span {
+  font-size: 12px;
+  color: #3D9A2F;
+}
+
+.card-like {
+  width: 34px;
+  height: 34px;
+  border: none;
+  border-radius: 6px;
+  background: #FFFFFF;
+  font-size: 18px;
+}
+
+.card-button {
+  width: 100%;
+  height: 40px;
+  border: none;
+  border-radius: 4px;
+  background: #0F1FA3;
+  color: #FFFFFF;
+  font-size: 13px;
+  font-weight: 400;
+}
+
+/*  Нижнее меню  */
+.menu-bottom {
+  position: fixed;               
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 64px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background: #FFFFFF;
+  border-top: 1px solid #DCDCEC;
+  text-align: center;
+  font-size: 12px;
+}
+
+.menu-bottom .active {
+  color: #0F1FA3;
+}
+
+
+/* Компьютер (экран шире 768px) */
+@media (min-width: 768px) {
+
+  body {
+    padding-bottom: 0;
+  }
+
+  h2 {
+    margin: 36px 80px 20px;
+    font-size: 28px;
+  }
+
+  
+  .header {
+    flex-direction: row;
+    gap: 40px;
+    height: 80px;
+    padding: 0 80px;
+  }
+
+  .search {
+    flex: 1;                     
+    width: auto;
+    height: 40px;
+  }
+
+  .menu-top {
+    display: flex;               
+    gap: 28px;
+    text-align: center;
+    font-size: 12px;
+  }
+
+  /* прячем телефонный банер */
+  .banner-mobile {
+    display: none;
+  }
+
+  .banner-desktop {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 260px;
+    margin: 40px 80px 0;
+    padding: 0 24px;
+    background: #0A0A0A;
+    border-radius: 4px;
+    color: #FFFFFF;
+  }
+
+  .banner-arrow {
+    width: 52px;
+    height: 52px;
+    border: 1.5px solid #FFFFFF;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 46px;
+    font-size: 30px;
+    flex:none;
+  }
+
+  .banner-content {
+    display: flex;
+    align-items: center;
+    gap: 56px;
+  }
+
+  .banner-content h3 {
+    font-size: 40px;
+    font-weight: 400;
+  }
+
+  .banner-content p {
+    font-size: 28px;
+  }
+
+  .banner-content .banner-sale {
+    color: #F0B90B;
+  }
+
+  .banner-image {
+    width: 230px;
+    height: 200px;
+  }
+
+  
+  .catalog {
+    gap: 16px;
+    padding: 0 80px;
+  }
+
+  .catalog-item {
+    flex: 1;
+    width: auto;
+    font-size: 16px;
+  }
+
+  .catalog-item img {
+    width: 100%;
+    height: 200px;
+    margin-bottom: 14px;
+    border-radius: 4px;
+  }
+
+  
+  .promo-title {
+    padding-bottom: 18px;
+  }
+
+  .promo {
+    gap: 72px;
+    padding: 30px 80px;
+  }
+
+  .card {
+    width: 164px;
+    font-size: 16px;
+  }
+
+  .card-image {
+    width: 140px;
+    height: 140px;
+  }
+
+  .card-discount {
+    right: -30px;
+    padding: 11px 10px;
+    font-size: 15px;
+  }
+
+  .card-dots {
+    width: 140px;
+    margin: 12px 0 18px;
+  }
+
+  .card-name {
+    height: 54px;
+    line-height: 27px;
+  }
+
+  .card-price b {
+    font-size: 18px;
+  }
+
+  .card-price s {
+    font-size: 12px;
+  }
+
+  .card-stock span {
+    font-size: 13px;
+  }
+
+  .card-like {
+    width: 38px;
+    height: 38px;
+  }
+
+  .card-button {
+    height: 42px;
+    font-size: 14px;
+  }
+
+  .menu-bottom {
+    display: none;
+  }
+}
